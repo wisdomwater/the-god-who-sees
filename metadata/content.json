@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "content": [
+    {
+      "id": "copyright-print",
+      "path": "copyright.md",
+      "type": "copyright",
+      "title": "Copyright (print)",
+      "includeIn": [
+        "pdf",
+        "paperback"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "copyright-digital",
+      "path": "copyright-epub.md",
+      "type": "copyright",
+      "title": "Copyright (digital)",
+      "includeIn": [
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "introduction",
+      "path": "introduction.md",
+      "type": "introduction",
+      "title": "Introduction",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-001",
+      "path": "chapters/01.md",
+      "type": "chapter",
+      "title": "Chapter 1: Not Quite Family",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-002",
+      "path": "chapters/02.md",
+      "type": "chapter",
+      "title": "Chapter 2: Used, Not Loved",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-003",
+      "path": "chapters/03.md",
+      "type": "chapter",
+      "title": "Chapter 3: When Jealousy Wounds",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-004",
+      "path": "chapters/04.md",
+      "type": "chapter",
+      "title": "Chapter 4: Driven Out",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-005",
+      "path": "chapters/05.md",
+      "type": "chapter",
+      "title": "Chapter 5: The God Who Sees",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-006",
+      "path": "chapters/06.md",
+      "type": "chapter",
+      "title": "Chapter 6: A Second Casting Out",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-007",
+      "path": "chapters/07.md",
+      "type": "chapter",
+      "title": "Chapter 7: Bread and Water",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-008",
+      "path": "chapters/08.md",
+      "type": "chapter",
+      "title": "Chapter 8: God Hears the Cry",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "chapter-009",
+      "path": "chapters/09.md",
+      "type": "chapter",
+      "title": "Chapter 9: God Was With the Boy",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "conclusion",
+      "path": "conclusion.md",
+      "type": "afterword",
+      "title": "Conclusion: The God Who Sees",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    }
+  ],
+  "excluded": [
+    {
+      "path": "blank.md",
+      "reason": "Empty layout placeholder; omission preserves rendered manuscript input."
+    },
+    {
+      "path": "back-cover.md",
+      "reason": "Cover copy is not in the compiler reading sequence."
+    },
+    {
+      "path": "README.md",
+      "reason": "Repository introduction, not manuscript content."
+    }
+  ]
+}

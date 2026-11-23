@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "the-god-who-sees",
+  "workType": "original",
+  "title": "The God Who Sees",
+  "subtitle": "Finding Hope In the Wilderness Of Church Hurt",
+  "author": "Michael Collins",
+  "sourceAuthors": [],
+  "sourceWorks": [],
+  "summary": "An original pastoral reflection on church hurt, belonging, and the God who sees those pushed to the margins. Michael Collins reads Hagar and Ishmael’s wilderness story alongside his own experience of feeling unseen in church.",
+  "description": "The God Who Sees accompanies readers who have served faithfully yet felt overlooked, used, rejected, or cast aside by a faith community. Michael Collins brings personal experience into conversation with Hagar and Ishmael in Genesis 16 and 21, exploring conditional belonging, lost agency, jealousy, exclusion, inadequate care, lament, and the possibility of life beyond familiar walls. Nine chapters move toward the names El Roi, the God who sees, and Ishmael, God hears, with a blessing at the end of each chapter. An introduction and concluding reflection frame the journey as witness and companionship rather than a step-by-step healing manual. This is an original work using biblical reflection, not an adaptation or translation of a prior book.",
+  "keywords": [
+    "church hurt",
+    "Hagar and Ishmael",
+    "El Roi",
+    "belonging",
+    "spiritual wilderness",
+    "religious exclusion",
+    "pastoral reflection"
+  ],
+  "themes": [
+    "divine-presence",
+    "community",
+    "suffering",
+    "hope",
+    "compassion",
+    "freedom",
+    "love"
+  ],
+  "traditions": [
+    "Christianity",
+    "Christian contemplation"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "unverified",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-god-who-sees",
+    "amazon": "https://www.amazon.com/dp/B0GCRDNMLW"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}

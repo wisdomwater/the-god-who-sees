@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "introduction": {
+      "contentId": "introduction",
+      "summary": "Memories of church, ordinary vocation, worship music, and feeling invisible introduce a personal wilderness journey. Hagar’s story becomes a companion for readers carrying questions, rejection, and the ache of being unseen.",
+      "keywords": [
+        "church hurt",
+        "worship music",
+        "feeling invisible"
+      ],
+      "themes": [
+        "suffering",
+        "community",
+        "hope"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-001": {
+      "contentId": "chapter-001",
+      "summary": "Hagar’s position near a household of promise but outside its belonging mirrors the pain of conditional church membership. The chapter names the difference between being useful and being welcomed as a whole person.",
+      "keywords": [
+        "conditional belonging",
+        "outsiders",
+        "agency"
+      ],
+      "themes": [
+        "community",
+        "compassion",
+        "love"
+      ],
+      "readingMinutes": 3
+    },
+    "chapter-002": {
+      "contentId": "chapter-002",
+      "summary": "Hagar being taken and given without a voice opens a reflection on people reduced to their usefulness. The chapter questions church practices that prize output over dignity and blesses the freedom to be cherished for oneself.",
+      "keywords": [
+        "being used",
+        "human dignity",
+        "church service"
+      ],
+      "themes": [
+        "freedom",
+        "compassion",
+        "community"
+      ],
+      "readingMinutes": 4
+    },
+    "chapter-003": {
+      "contentId": "chapter-003",
+      "summary": "Jealousy and insecurity turn Hagar’s pregnancy into a threat within the household. The reflection considers gifts and expansive faith that meet suspicion, inviting readers to honor what remains alive despite rejection.",
+      "keywords": [
+        "jealousy",
+        "spiritual gifts",
+        "gatekeeping"
+      ],
+      "themes": [
+        "suffering",
+        "hope",
+        "freedom"
+      ],
+      "readingMinutes": 5
+    },
+    "chapter-004": {
+      "contentId": "chapter-004",
+      "summary": "Hagar’s flight becomes a companion for those who leave a community because staying is unbearable. The chapter honors grief and displacement while attending to small springs of nourishment beyond familiar walls.",
+      "keywords": [
+        "leaving church",
+        "exile",
+        "springs in the wilderness"
+      ],
+      "themes": [
+        "suffering",
+        "hope",
+        "divine-presence"
+      ],
+      "readingMinutes": 4
+    },
+    "chapter-005": {
+      "contentId": "chapter-005",
+      "summary": "Hagar names the God who sees her by a wilderness spring. The chapter explores the freedom, resilience, and cost of an untamed faith that discovers divine presence beyond institutional boundaries.",
+      "keywords": [
+        "El Roi",
+        "being seen",
+        "untamed faith"
+      ],
+      "themes": [
+        "divine-presence",
+        "freedom",
+        "trust"
+      ],
+      "readingMinutes": 5
+    },
+    "chapter-006": {
+      "contentId": "chapter-006",
+      "summary": "A second expulsion deepens the wound of exclusion and raises painful questions about God’s place in the story. Lament names the betrayal of rejection justified with sacred language while holding onto an un-erased future.",
+      "keywords": [
+        "repeated rejection",
+        "lament",
+        "religious exclusion"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty",
+        "hope"
+      ],
+      "readingMinutes": 6
+    },
+    "chapter-007": {
+      "contentId": "chapter-007",
+      "summary": "Bread and a skin of water become an image of care that falls short of real need. The chapter grieves gestures and platitudes offered where presence and sustaining help were needed.",
+      "keywords": [
+        "insufficient care",
+        "presence",
+        "bread and water"
+      ],
+      "themes": [
+        "compassion",
+        "suffering",
+        "community"
+      ],
+      "readingMinutes": 4
+    },
+    "chapter-008": {
+      "contentId": "chapter-008",
+      "summary": "Hagar and Ishmael’s cries in the desert are met by the promise of life and a newly seen well. The reflection holds lament and despair alongside hope for care that reaches those others overlook.",
+      "keywords": [
+        "God hears",
+        "lament",
+        "well in the desert"
+      ],
+      "themes": [
+        "hope",
+        "divine-presence",
+        "compassion"
+      ],
+      "readingMinutes": 5
+    },
+    "chapter-009": {
+      "contentId": "chapter-009",
+      "summary": "God’s continuing presence with Ishmael opens a longer story of growth outside the household. The wilderness can become a place of formation and unexpected nourishment without erasing the grief of exclusion.",
+      "keywords": [
+        "life beyond church walls",
+        "Ishmael",
+        "wilderness growth"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "hope",
+        "divine-presence"
+      ],
+      "readingMinutes": 4
+    },
+    "conclusion": {
+      "contentId": "conclusion",
+      "summary": "Reading Hagar from the margins changes whose voices become audible in the story. The conclusion invites readers to receive a wide divine welcome and extend that same compassion toward themselves and others.",
+      "keywords": [
+        "El Roi",
+        "wide welcome",
+        "seeing the margins"
+      ],
+      "themes": [
+        "compassion",
+        "love",
+        "hope"
+      ],
+      "readingMinutes": 4
+    }
+  }
+}
